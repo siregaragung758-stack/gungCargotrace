@@ -9,7 +9,7 @@ CargoTrace is a single, unified logistics control tower built with **Laravel 10*
 | Southeast Asia → Australia | Singapore → Melbourne | 24 h | Documentation issue | Exception resolution |
 
 There is no per-scenario grouping: every shipment, chart, map marker and exception lives in the same "one world" view.
-
+link url web hosting : https://cargotrace-production-2a5f823d.up.railway.app/
 ## Feature overview
 
 - **Authentication & roles** — Sanctum bearer tokens; Admin / Operator / Customer. Authorization is enforced server-side by middleware, not just hidden buttons.
